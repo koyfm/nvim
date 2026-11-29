@@ -1,4 +1,5 @@
 require("config.diagnostic")
+require("config.filetype")
 require("config.global")
 require("config.keymap")
 require("config.options")

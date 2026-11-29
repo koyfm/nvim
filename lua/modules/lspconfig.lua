@@ -9,6 +9,7 @@ return {
       "nixd",
       "ruff",
       "rust_analyzer",
+      "svelte",
       "ty",
       "yamlls",
     })
